@@ -55,18 +55,46 @@ body{
   border-bottom: 1px solid black;
 }
 
+.password-container {
+  position: relative;
+  width: 100%;
+}
+
+.password-container input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  user-select: none;
+}
+
 .container input::placeholder{
   font-size: 12px;
   font-style: italic;
 }
 
 button{
-  background-color: purple;
+  background-color: #007bff;
   border: none;
   font-size: 20px;
   color: white;
-  border-radius: 5px;
-  padding: 10px;
+  border-radius: 6px;
+  padding: 12px 24px;
   cursor: pointer;
   margin: 10px 0;
+  box-shadow: 0 3px 6px rgba(0,123,255,0.3);
+  transform: translateY(0);
+  transition: all 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(0,123,255,0.4);
 }
